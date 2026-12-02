@@ -17,7 +17,11 @@
   const list = document.querySelector("#project-list");
   const compact = list.dataset.view === "compact";
   const validProjects = projects.filter(p => p && typeof p.title === "string" && p.title.trim());
-  (compact ? validProjects.slice(0, 3) : validProjects).forEach((project, index) => {
+  const featuredProjects = validProjects.filter(p => p.featured === true);
+  const displayedProjects = compact
+    ? (featuredProjects.length ? featuredProjects : validProjects.slice(0, 3))
+    : validProjects;
+  displayedProjects.forEach((project, index) => {
     const id = project.id || `project-${index + 1}`;
     if (compact) {
       const row = create("a", "project-summary", "");

@@ -1,11 +1,30 @@
 // Add projects inside the array below. Copy an existing entry,
 // then replace the text and URLs with your own details.
-// Projects appear in the order listed. Leave demo/image empty to omit them.
+// Projects appear in the order listed. Set featured: true to show on the home page.
+// Leave demo/image empty to omit them.
 // Use double quotes around text and a comma between each project object.
 window.PROJECTS = [
   {
+  title: "Game Boy Color (GBC) Hardware Emulator",
+  id: "gbc-fpga-emulator",
+  featured: true,
+  date: "October 2026 - Present",
+  summary: "GBC Emulator implemented on a Spartan-7 FPGA",
+  description: "Designed a custom Game Boy Color RTL core in SystemVerilog on the AMD Urbana FPGA, implementing a Sharp LR35902 8-bit CPU, GBC system bus, on-chip BRAM memory architecture, and multi-stage scanline Picture Processing Unit (PPU).",
+  details: [
+    "Integrated a MicroBlaze SoC and DDR3 AXI Controller (128 MB) to manage external ROM loading, MBC5 bank switching, and MAX3421E USB HID inputs via Vitis C firmware to run larger commercial GBC games.",
+    "Developed a dual-port framebuffer and video scaler for real-time HDMI display output, alongside a 4-channel hardware Audio Processing Unit (APU) with PWM DAC and DMG monochrome backward compatibility.",
+  ],
+  technologies: ["SystemVerilog", "Xilinx Vivado", "Spartan-7 FPGA", "Computer Architecture", "DDR3", "MicroBlaze SoC"],
+  github: "",
+  demo: "",
+  image: "",
+  imageAlt: "",
+  },
+  {
   title: "16-bit SLC-3 Microprocessor on FPGA",
   id: "slc3-fpga-microprocessor",
+  featured: true,
   date: "October 2026",
   summary: "SystemVerilog CPU implemented on a Spartan-7 FPGA",
   description: "Designed and synthesized a 16-bit SLC-3 microprocessor in SystemVerilog for a Xilinx Spartan-7 FPGA, including the datapath, ALU, register file, memory-mapped I/O, instruction decoder, and multi-cycle finite-state control unit.",
@@ -18,10 +37,11 @@ window.PROJECTS = [
   demo: "",
   image: "",
   imageAlt: "",
-},
+  },
   {
     title: "Spotify Media Controller",
     id: "spotify-media-controller",
+    featured: false,
     date: "June 2026",
     summary: "Embedded Spotify controller",
     description: "A physical Spotify controller built with a Raspberry Pi Pico 2W and a 1.3-inch LCD. Combines USB playback controls with Wi-Fi volume control, a now-playing display, and a look at what’s next in the queue.",
@@ -35,6 +55,7 @@ window.PROJECTS = [
   {
     title: "Integrated Fishing Drone",
     id: "integrated-fishing-drone",
+    featured: true,
     date: "December 2025 – June 2026",
     summary: "FPV drone with a payload release system",
     description: "Engineered a 7-inch Betaflight FPV drone on a SpeedyBee F405 stack, tuned to deploy a payload of more than 2 pounds.",
@@ -51,6 +72,7 @@ window.PROJECTS = [
   {
     title: "Camera Gear Detector",
     id: "camera-gear-detector",
+    featured: false,
     date: "December 2025",
     summary: "Real-time equipment recognition",
     description: "A real-time computer vision system that identifies equipment in my photography setup. Runs a YOLO11s model through ONNX Runtime and DirectML for inference accelerated by AMD GPUs.",

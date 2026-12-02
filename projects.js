@@ -15,7 +15,7 @@ window.PROJECTS = [
     "Integrated a MicroBlaze SoC and DDR3 AXI Controller (128 MB) to manage external ROM loading, MBC5 bank switching, and MAX3421E USB HID inputs via Vitis C firmware to run larger commercial GBC games.",
     "Developed a dual-port framebuffer and video scaler for real-time HDMI display output, alongside a 4-channel hardware Audio Processing Unit (APU) with PWM DAC and DMG monochrome backward compatibility.",
   ],
-  technologies: ["SystemVerilog", "Xilinx Vivado", "Spartan-7 FPGA", "Computer Architecture", "DDR3", "MicroBlaze SoC"],
+  technologies: ["SystemVerilog", "Xilinx Vivado", "Spartan-7 FPGA", "Computer Architecture", "DDR3", "MicroBlaze SoC", "AXI", "HDMI"],
   github: "",
   demo: "",
   image: "",
